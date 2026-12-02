@@ -339,7 +339,7 @@ If you prefer not to run Steps 0–8 manually, cross-platform helper scripts und
 | Skip baseline backup | `--no-backup` | `-NoBackup` | `disable-telemetry` only; skips `./backups/<timestamp>/` dump |
 | Revert all optional scopes | `--all` | `-All` | `revert-telemetry` only; includes Tier B, Play Protect, Components, User 999, & Private DNS |
 | Re-enable baseline opt-outs | `--restore-stock-optouts` | `-RestoreStockOptouts` | `revert-telemetry` only; restores `user_experience_improve_plan`, `multi_cb`, `bug_report`, `AIE_STATE`, & `dropbox` |
-| Usage help | `-h` / `--help` | `Get-Help` / `-?` | Prints usage summary and examples |
+| Usage help | `-h` / `--help` | `-Help` / `-h` / `Get-Help` | Prints usage summary and examples |
 
 > **Manual Playbook (Steps 0–8):** The step-by-step commands below remain the canonical reference for every action performed by the scripts.
 
@@ -1068,12 +1068,15 @@ This documentation was produced from a multi-pillar, strictly read-only audit on
 
 ## Contributing
 
-Contributions are welcome via issues or pull requests:
-- Read-only dumps or verification diffs from other Funtouch OS 15 / OriginOS builds or regional variants (`eu`, `in`, `ru`, `cn`)
+See [CONTRIBUTING.md](CONTRIBUTING.md) for full contribution guidelines, mandatory PII redaction requirements, read-only collection commands, and script/documentation parity checks.
+
+Summary of welcome contributions:
+- Read-only dumps or verification diffs from other Funtouch OS 15 / OriginOS builds or regional variants (`eu`, `in`, `ru`, `cn`, `id`)
 - Tested feedback on component-level disables or VGC-protected packages for specific firmware versions
 - Additions or false-positive reports for the telemetry domain blocklist
+- Improvements to `scripts/disable-telemetry.{sh,ps1}` and `scripts/revert-telemetry.{sh,ps1}`
 
-> Please **redact all personal identifiers** (ADB serial numbers, IMEIs, Android IDs, email addresses, Wi-Fi SSIDs/MACs, IP addresses, and personal third-party app lists) before submitting logs or dumps.
+> Please **redact all personal identifiers** (ADB serial numbers, IMEIs, UFSIDs, Android IDs, email addresses, Wi-Fi SSIDs/MACs, IP addresses, personal third-party app lists, and raw `sdc_*` usage entries) before submitting logs or dumps.
 
 ---
 
